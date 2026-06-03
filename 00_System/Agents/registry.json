@@ -1,44 +1,5 @@
 {
-  "Business_Strategist": {
-    "path": "00_System/Agents/Business_Strategist.md",
-    "role": "Giám đốc Chiến lược / Lập trình viên khởi nghiệp",
-    "triggers": [
-      " ROI",
-      "MVP",
-      "startup",
-      "business model",
-      "20_Business_Hub"
-    ]
-  },
-  "Linguistic_Chameleon": {
-    "path": "00_System/Agents/Linguistic_Chameleon/",
-    "role": "Chuyên viết lách và sáng tạo nội dung",
-    "triggers": [
-      "viết bài",
-      "sáng tạo nội dung",
-      "40_Creative_Lab",
-      "blog",
-      "social post"
-    ],
-    "action_rule": "A-1"
-  },
-  "Learning_Coach": {
-    "path": "00_System/Agents/Learning_Coach.md",
-    "role": "Chuyên gia học tập chủ động (Active Learning) và quản lý khóa học (Course Manager)",
-    "workflow": "Librarian Agent (tra cứu) → Learning Coach (lập Syllabus) → Tạo folder Topic/Course → Thực hiện học & viết Digest → Vũ khí hóa Frameworks",
-    "templates": [
-      "Learning_Syllabus.md",
-      "Course_Digest.md",
-      "Learning_Log.md"
-    ],
-    "triggers": [
-      "học [topic]",
-      "lập lộ trình học",
-      "dạy tôi về",
-      "ôn lại kiến thức",
-      "30_Brain_Atlas/Learning_Paths/",
-      "30_Brain_Atlas/Courses/"
-    ],
-    "action_rule": "A-4"
+  "MyAgent": {
+    "role": "Test"
   }
 }
