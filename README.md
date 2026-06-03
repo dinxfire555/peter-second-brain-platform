@@ -16,7 +16,7 @@ Trải nghiệm [PLATFORM] được thiết kế để "plug-and-play":
    python setup.py
    ```
    *Wizard sẽ hỏi bạn một số thông tin cơ bản: Tên Agent (ví dụ: Alice, Jarvis), Ngôn ngữ giao tiếp, Adapter AI muốn sử dụng.*
-3. **Bắt đầu sử dụng:** Mở thư mục bằng Obsidian và bắt đầu giao tiếp với Agent của bạn. Mọi thư mục, rule, và cấu hình đều đã tự động sinh ra và thiết lập riêng cho bạn!
+3. **Bắt đầu sử dụng:** Mở thư mục bằng Obsidian và bắt đầu giao tiếp với Agent của bạn. Mọi thư mục, rule, và cấu hình đều đã tự động sinh ra và thiết lập riêng cho bạn! Các AI Workflows độc quyền (như `/save_brain`, `/recap`) cũng đã được cài đặt tự động vào môi trường Agent của bạn.
 
 ---
 

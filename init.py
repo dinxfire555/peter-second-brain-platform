@@ -16,7 +16,8 @@ try:
     from core.init import (
         write_vault_config,
         generate_vault_structure,
-        seed_file
+        seed_file,
+        install_ai_workflows
     )
 except ImportError as e:
     logging.critical(f"❌ Lỗi nghiêm trọng: Không thể import thư viện khởi tạo: {e}")
@@ -116,6 +117,13 @@ def run_init(args_dict):
         logging.error("⚠️  Hệ thống khởi tạo một phần thành công. Cấu hình và thư mục đã được tạo.")
         logging.error("   Bạn hãy khắc phục lỗi template và chạy lại: python init.py --force")
         sys.exit(1)
+        
+    # ── Step 6: Cài đặt AI Workflows vào hệ thống ──
+    try:
+        adapter_type = config.get("ai_adapter", "none")
+        install_ai_workflows(adapter_type, vault_root_path)
+    except Exception as e:
+        logging.error(f"⚠️ Không thể cài đặt AI Workflows: {e}")
         
     logging.info("\n🎉 CHÚC MỪNG! Second Brain Platform đã được khởi tạo thành công! 🎉")
 
