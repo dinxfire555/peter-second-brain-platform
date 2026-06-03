@@ -20,6 +20,28 @@ Trải nghiệm [PLATFORM] được thiết kế để "plug-and-play":
 
 ---
 
+## 🎯 Pain-Points Giải Quyết (Why this framework?)
+
+Khi sử dụng AI (Claude, Gemini, OpenCode) với thư mục cục bộ, người dùng thường gặp phải các giới hạn mà nền tảng này đã xử lý triệt để:
+
+1. **Context Drift (Chứng hay quên của AI):**
+   - **Pain-point:** AI thường quên bối cảnh dự án, các file quan trọng, hoặc quy định làm việc sau một thời gian chat dài.
+   - **Giải pháp:** Hệ thống sử dụng bộ nhớ có cấu trúc cục bộ (`.brain/brain.data.json` và `session.json`). Cùng với quy trình `/save_brain` và `/recap`, AI ghi nhớ trạng thái dự án vĩnh viễn và khôi phục ngữ cảnh nhanh chóng.
+
+2. **Cấu hình Hardcode cứng nhắc:**
+   - **Pain-point:** Để tùy biến hoặc chia sẻ hệ thống cho người khác, bạn phải sửa thủ công tên Agent, đường dẫn thư mục ở hàng chục file markdown khác nhau.
+   - **Giải pháp:** Cơ chế **Build-time Resolution** với `vault.config.json`. Bạn chỉ cần định nghĩa cấu hình một lần, hệ thống sẽ tự động đúc (render) ra toàn bộ các quy tắc AI với tên và thư mục của riêng bạn.
+
+3. **Rò rỉ Dữ liệu Nghiệp vụ (Data Leakage):**
+   - **Pain-point:** Bạn muốn mã nguồn mở (Open Source) công cụ của mình, nhưng sợ lộ các quy tắc kinh doanh, dự án tư nhân (như FCI).
+   - **Giải pháp:** Kiến trúc Plugin phân tách hoàn toàn mã nguồn lõi (Core Engine) và tri thức nghiệp vụ (Plugins/Content). Quy tắc cá nhân được giới hạn trong Vault nội bộ, giữ cho mã nguồn public luôn sạch sẽ (Universal).
+
+4. **Rào cản Cài đặt (Setup Complexity):**
+   - **Pain-point:** Đòi hỏi kiến thức lập trình phức tạp, cài đặt Node.js hoặc thư viện Python (pip install) rườm rà.
+   - **Giải pháp:** Hệ thống cài đặt CLI theo tiêu chuẩn Zero-Dependency. Bạn chỉ cần "Clone and Play" qua giao diện cài đặt tương tác thân thiện.
+
+---
+
 ## 🧬 Platform DNA: Triết lý Kiến trúc
 
 [PLATFORM] tuân thủ nghiêm ngặt nguyên tắc **"Tách biệt Engine và Content"**. Điều này cho phép nền tảng liên tục nhận các bản cập nhật core mà không làm ảnh hưởng đến dữ liệu cá nhân hay tùy biến của người dùng.
