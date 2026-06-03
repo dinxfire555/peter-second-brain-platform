@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "plugin.config.schema.json",
+  "title": "Second Brain Platform — Plugin Config",
+  "type": "object",
+  "required": ["name", "version", "platform_version_required", "hooks"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Unique plugin ID: lowercase, hyphens only. Example: [company]-compliance"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "display_name": {
+      "type": "string",
+      "description": "Human-readable name for UI display"
+    },
+    "platform_version_required": {
+      "type": "string",
+      "description": "Semver range. Example: >=1.0.0",
+      "pattern": "^[><=!~^].*"
+    },
+    "hooks": {
+      "type": "object",
+      "properties": {
+        "rule_templates": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Paths to rule template files this plugin provides"
+        },
+        "agents": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Agent IDs this plugin registers in registry.json"
+        },
+        "folder_map_additions": {
+          "type": "object",
+          "additionalProperties": { "type": "string" },
+          "description": "Additional folder_map entries. Use {{key}} references. Conflict: earlier in plugins[] wins."
+        },
+        "brain_additions": {
+          "type": "object",
+          "properties": {
+            "gotchas": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "requires_integrations": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Integration IDs this plugin needs. Graceful: warn if disabled, don't crash."
+    },
+    "config_schema": {
+      "type": "object",
+      "description": "JSON Schema for plugin-specific config user sets in vault.config.json"
+    }
+  }
+}

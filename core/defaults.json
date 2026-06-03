@@ -1,0 +1,33 @@
+{
+  "_comment": "Platform baseline config. Read-only. Do NOT edit manually. Modified by platform upgrades only.",
+
+  "schema_version": "1.0.0",
+  "platform_version": "1.0.0",
+
+  "agent_name": "Peter",
+  "language": "vi",
+
+  "vault_root": ".",
+
+
+
+  "persona": "developer",
+
+  "ai_adapters": ["antigravity"],
+
+  "integrations": {
+    "notebooklm": {
+      "enabled": false,
+      "notebooks": {}
+    },
+    "mcp_hub": {
+      "enabled": false,
+      "endpoint": ""
+    },
+    "proxima": {
+      "enabled": false
+    }
+  },
+
+  "plugins": []
+}

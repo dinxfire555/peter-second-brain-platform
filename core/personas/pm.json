@@ -1,0 +1,9 @@
+{
+  "folder_map": {
+    "work": "10_Product",
+    "business": "20_Strategy"
+  },
+  "plugins": [
+    "jira-sync"
+  ]
+}

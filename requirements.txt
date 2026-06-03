@@ -1,0 +1,10 @@
+# requirements.txt — Platform Python dependencies
+# Install: pip install -r requirements.txt
+
+# ── Required ──────────────────────────────────────────────────
+jsonschema>=4.0.0    # Config validation in sync_engine.py (Phase A)
+
+# ── Optional ──────────────────────────────────────────────────
+# psutil>=5.9.0      # Hub liveness check in sync_mcp.py (Phase D)
+#                    # Without psutil: Hub shown as [Status Unknown]
+#                    # Install: pip install psutil

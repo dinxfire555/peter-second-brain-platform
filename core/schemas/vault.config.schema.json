@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "vault.config.schema.json",
+  "title": "Second Brain Platform — Vault Config",
+  "type": "object",
+  "required": [
+    "schema_version", "platform_version",
+    "agent_name", "language", "vault_root",
+    "folder_map", "persona", "ai_adapters",
+    "integrations", "plugins"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "Semver format: MAJOR.MINOR.PATCH"
+    },
+    "platform_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "agent_name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "language": {
+      "type": "string",
+      "enum": ["vi", "en"]
+    },
+    "vault_root": {
+      "type": "string"
+    },
+    "folder_map": {
+      "type": "object",
+      "required": ["system", "inbox", "knowledge", "creative", "archive", "dashboard"],
+      "properties": {
+        "system":    { "type": "string" },
+        "inbox":     { "type": "string" },
+        "work":      { "type": "string" },
+        "business":  { "type": "string" },
+        "knowledge": { "type": "string" },
+        "creative":  { "type": "string" },
+        "archive":   { "type": "string" },
+        "assets":    { "type": "string" },
+        "dashboard": { "type": "string" }
+      },
+      "additionalProperties": { "type": "string" }
+    },
+    "persona": {
+      "type": "string",
+      "enum": ["developer", "writer", "researcher", "pm", "business", "student"]
+    },
+    "ai_adapters": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["antigravity", "claude-code", "cursor", "windsurf"]
+      },
+      "minItems": 1
+    },
+    "integrations": {
+      "type": "object",
+      "properties": {
+        "notebooklm": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "notebooks": { "type": "object" }
+          }
+        },
+        "mcp_hub": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "endpoint": { "type": "string" }
+          }
+        },
+        "proxima": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "plugins": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

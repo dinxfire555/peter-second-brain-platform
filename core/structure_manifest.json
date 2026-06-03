@@ -1,0 +1,21 @@
+{
+  "_comment_level1": "Level 1: Top-level folders — user can customize all values",
+  "system":    "00_System",
+  "inbox":     "01_Inbox",
+  "work":      "10_Work",
+  "business":  "20_Business",
+  "knowledge": "30_Knowledge",
+  "creative":  "40_Creative",
+  "archive":   "99_Archive",
+  "assets":    "99_Assets",
+  "dashboard": "00_Dashboard.md",
+
+  "_comment_level2": "Level 2: System sub-folders — use {{key}} reference, auto-follow Level 1",
+  "meta":       "{{system}}/Meta",
+  "scripts":    "{{system}}/Scripts",
+  "templates":  "{{system}}/Templates",
+  "backlog":    "{{system}}/Backlog",
+  "agents":     "{{system}}/Agents",
+  "governance": "{{system}}/Governance",
+  "archive_sys":"{{system}}/Archive"
+}

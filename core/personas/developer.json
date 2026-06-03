@@ -1,0 +1,10 @@
+{
+  "folder_map": {
+    "work": "10_Projects",
+    "knowledge": "30_Snippets"
+  },
+  "plugins": [
+    "github-sync",
+    "mcp_hub"
+  ]
+}

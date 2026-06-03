@@ -1,0 +1,9 @@
+{
+  "folder_map": {
+    "work": "10_Research",
+    "knowledge": "30_Literature"
+  },
+  "plugins": [
+    "notebooklm"
+  ]
+}

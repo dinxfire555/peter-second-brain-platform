@@ -1,0 +1,44 @@
+# ────────────────────────────────────────────────────────────
+# Second Brain Platform — Generated Files
+# Rendered by: python scripts/sync_engine.py
+# Do NOT commit these files. They are generated from templates.
+# ────────────────────────────────────────────────────────────
+
+# ── AI Adapter Files (generated from core/adapters/templates/) ──
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+
+# ── AI Rule Files (generated from core/rules/templates/) ──
+.ai_action_rules.md
+.ai_rules.md
+
+# ── User Configuration ──
+vault.config.json
+
+# ── Brain Runtime State ──
+# brain.data.json là tên mới của session.json sau Phase E (N3 — brain.json split)
+# Trong Phase A: chỉ gitignore brain.data.json (chưa tồn tại, an toàn)
+# session.json: GIỮ TRACK cho đến khi Phase E rename + migrate
+.brain/brain.data.json
+# .brain/session.json   ← sẽ thêm ở đây trong Phase E sau khi đổi tên
+
+# ────────────────────────────────────────────────────────────
+# Python
+# ────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# ────────────────────────────────────────────────────────────
+# OS Files
+# ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini

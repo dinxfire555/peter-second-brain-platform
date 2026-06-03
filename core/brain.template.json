@@ -1,0 +1,530 @@
+{
+  "knowledge_items": {
+    "notes": [
+      {
+        "name": "Draft Second Brain Platform User Guide",
+        "path": "00_System/Backlog/Peter-Platform-Packaging-Plan/Draft_Second_Brain_Platform_User_Guide.md",
+        "tags": [
+          "guide",
+          "documentation",
+          "platform",
+          "user-guide"
+        ],
+        "summary": "Bản nháp hướng dẫn sử dụng Second Brain Platform: cài đặt, cấu trúc core, cách dùng slash commands, bảo trì và nâng cấp."
+      },
+      {
+        "name": "Kế hoạch Đóng gói Peter thành Second Brain Platform — v2.0",
+        "path": "00_System/Backlog/2026-05-31-Peter-Platform-Packaging-Plan.md",
+        "tags": [
+          "plan",
+          "platform",
+          "backlog",
+          "packaging"
+        ],
+        "summary": "Bản kế hoạch chi tiết phân loại 18 Action Rules (Universal/Parameterize/Plugin), đánh giá lại backlog tasks cũ và bổ sung lộ trình 4 giai đoạn đóng gói Peter thành Git Template Repository."
+      },
+      {
+        "name": "TikTok Feasibility Study v2 — Non-Tech Rewrite",
+        "path": "10_Work_FCI/Omni_Support_v1/02_Requirements_Docs/Drafts/Multiple_Integration_Tiktok/2026-05-26-Feasibility-Study-Multiple-TikTok-Integration.md",
+        "tags": [
+          "tiktok",
+          "feasibility-study",
+          "omni-support",
+          "non-tech"
+        ],
+        "summary": "Phien ban cap nhat cua Feasibility Study tich hop ~250 kenh TikTok vao Omni Support. Da viet lai bang tieng Viet don gian cho nguoi non-tech: uu tien thuat ngu tieng Viet, co mo ngoac (tu tieng Anh thong dung). Bo sung: luong xac thuc QR tap trung cho chu shop, co che Polling Gom lo Hieu nang cao, Phan quyen va Phan luong theo Nhom (Group-based Assignment), Danh sach Tinh nang Nghiep vu chia 5 nhom (P0/P1/P2). Lo trinh chuan hoa 5 Phase, 12 Sprint thay vi 'tuan' nhu v1."
+      },
+      {
+        "name": "Peter Claude Code User Guide",
+        "path": ".claude/peter/Peter_Claude_Code_Guide.md",
+        "tags": [
+          "guide",
+          "documentation",
+          "claude-code",
+          "peter",
+          "orchestrator"
+        ],
+        "summary": "Tài liệu hướng dẫn sử dụng chi tiết hệ thống Peter Orchestrator MVP trong Claude Code, bao gồm định tuyến 3-Tier, cách dùng 16 agents và 34 skills, cơ chế shared state và preferences."
+      },
+      {
+        "name": "Antigravity Model Guide",
+        "path": "00_System/Tools/Antigravity_Model_Guide.md",
+        "tags": [
+          "guide",
+          "documentation",
+          "antigravity",
+          "model",
+          "cheat-sheet"
+        ],
+        "summary": "Hướng dẫn sử dụng chi tiết hệ thống model trên Antigravity IDE (Gemini, Claude, GPT-OSS), bao gồm đặc tính, ma trận lựa chọn và phương án tối ưu."
+      },
+      {
+        "name": "auto_worker.py",
+        "path": ".brain/scripts/auto_worker.py",
+        "tags": [
+          "script",
+          "maintenance",
+          "auto-worker"
+        ],
+        "summary": "Script Quản gia thực thi các tác vụ bảo trì định kỳ: Inbox triage, Orphan notes, Pending tasks, Log rotation & Archive."
+      },
+      {
+        "name": "3-Tier AI Governance Implementation Plan",
+        "path": "00_System/Archive/Plans/implementation_plan.md",
+        "tags": [
+          "plan",
+          "ai-rules",
+          "architecture",
+          "governance"
+        ],
+        "summary": "Kế hoạch tái cấu trúc .ai_rules.md thành kiến trúc 3 tầng. Phase 0 hoàn thành. Phase 1-3 đang chờ thực thi."
+      },
+      {
+        "name": "BRIEF_Graph_Synthesizer.md",
+        "path": "00_System/Backlog/BRIEF_Graph_Synthesizer.md",
+        "tags": [
+          "brief",
+          "graph-synthesizer",
+          "system-upgrade",
+          "moc",
+          "knowledge-synthesis"
+        ],
+        "summary": "Bản Brief chi tiết cho tính năng Graph Synthesizer: cơ chế khởi động 2 đường (save-brain / trực tiếp), 2 chế độ quét (Fast/Deep), cấu trúc MOC bắt buộc (summary + index)."
+      },
+      {
+        "name": "BRIEF_Auto_MCP_Sync.md",
+        "path": "00_System/Backlog/BRIEF_Auto_MCP_Sync.md",
+        "tags": [
+          "brief",
+          "mcp-sync",
+          "automation",
+          "powershell",
+          "system-bridge"
+        ],
+        "summary": "Bản Brief cho hệ thống đồng bộ MCP tự động: Cơ chế Discovery & Enrichment (Hardened v3.2) với Blacklist rác, ID Index an toàn và AI tự động search mô tả."
+      },
+      {
+        "name": "BRIEF_MCP_Discovery_Upgrade.md",
+        "path": "00_System/Backlog/BRIEF_MCP_Discovery_Upgrade.md",
+        "tags": [
+          "brief",
+          "mcp-hub",
+          "routing",
+          "discovery"
+        ],
+        "summary": "Bản Brief giải pháp 'Smart Gateway Discovery & Routing' cho MCP-Hub, bổ sung hub_list_servers meta-tool và cơ chế Auto-Sync sub-servers."
+      },
+      {
+        "name": "Extension Bridge Framework",
+        "path": "00_System/Scripts/Invoke-ExtensionBridge.ps1",
+        "tags": [
+          "framework",
+          "cli",
+          "bridge",
+          "security",
+          "powershell"
+        ],
+        "summary": "Khung kết nối vạn năng (Core Router) giữa AI và Native CLI tools. Tích hợp 4 lớp bảo vệ: JSON Schema Validation, Anti-Injection, Output Truncation, và Structured Response."
+      },
+      {
+        "name": "Udemy Parser Module (Peter Extractor v1.4)",
+        "path": "00_System/Tools/Peter_Extractor/background.js",
+        "tags": [
+          "extension",
+          "udemy",
+          "scraper",
+          "automation"
+        ],
+        "summary": "Module cào đa nền tảng hỗ trợ Udemy Business và Skilljar. Tích hợp Auto-Transcript Clicker và logic xử lý Article lectures. Đã được xác nhận hoạt động tốt thông qua Batch-Scraping tự động."
+      },
+      {
+        "name": "Ultimate Synergy Implementation Plan v4.0",
+        "path": "00_System/Plans/Ultimate_Synergy/Execution_Plan_Phases.md",
+        "tags": [
+          "plan",
+          "architecture",
+          "claude-code",
+          "synergy"
+        ],
+        "summary": "Thiết kế kiến trúc v4.0 cho hệ thống Ultimate Synergy (Peter x Claude Code). Giải quyết 13 issues bao gồm Drop-box lock, XML escaping, và silent background execution."
+      },
+      {
+        "name": "Ultimate_Synergy_Guide.md",
+        "path": "00_System/Tools/Ultimate_Synergy_Guide.md",
+        "tags": [
+          "tool_guide",
+          "synergy",
+          "automation"
+        ],
+        "summary": "Hướng dẫn vận hành cầu nối Peter x Claude Code (v4.0). Bao gồm quy trình Handoff, Ingest và bảo trì tự động."
+      },
+      {
+        "name": "OmniCLI_Discovery_Guide.md",
+        "path": "00_System/Tools/OmniCLI_Discovery_Guide.md",
+        "tags": [
+          "tool_guide",
+          "extension_sync",
+          "omni-cli",
+          "wmi",
+          "safety-first"
+        ],
+        "summary": "Hướng dẫn vận hành hệ thống đồng bộ Extension đa IDE (Hardened v3.2). Hỗ trợ nhận diện qua CIM/WMI fallback, TTL Caching, Process Timeout, cơ chế Safe Rollback và UTF-8 no BOM."
+      },
+      {
+        "name": "AutoWorker_System_Guide.md",
+        "path": "00_System/Tools/AutoWorker_System_Guide.md",
+        "tags": [
+          "tool_guide",
+          "maintenance",
+          "automation",
+          "daemon"
+        ],
+        "summary": "Hướng dẫn vận hành hệ thống bảo trì tự động (Quản gia Peter). Bao gồm Ingest, Watchdog, Triage và Log Rotation."
+      },
+      {
+        "name": "Harness Validation Implementation Plan v7.0",
+        "path": "00_System/Archive/Plans/implementation_plan.md",
+        "tags": [
+          "plan",
+          "harness",
+          "validation",
+          "security",
+          "audit"
+        ],
+        "summary": "Kế hoạch v7.0 triển khai giao thức kiểm chứng file và test execution. Vá lỗ hổng Command Injection, Routing gap và Argument splitting."
+      },
+      {
+        "name": "MCP-Hub Gateway Implementation Plan v5",
+        "path": "00_System/Archive/Plans/implementation_plan.md",
+        "tags": [
+          "plan",
+          "architecture",
+          "mcp-hub",
+          "gateway"
+        ]
+      },
+      {
+        "name": "EXECUTION_Phase_2_Proxima.md",
+        "path": "00_System/Archive/Plans/MCP-Hub-Gateway/EXECUTION_Phase_2_Proxima.md",
+        "tags": [
+          "plan",
+          "execution",
+          "proxima",
+          "migration"
+        ],
+        "summary": "Chi tiết các task di trú Proxima Server sang MCP-Hub Gateway, cập nhật Rules nhận thức của Peter và cập nhật Vocabulary từ điển."
+      },
+      {
+        "name": "MCP-Hub User Guide",
+        "path": "00_System/Tools/MCP-Hub/MCP-Hub-User-Guide.md",
+        "tags": [
+          "guide",
+          "mcp-hub",
+          "documentation",
+          "tool_guide"
+        ],
+        "summary": "Hướng dẫn vận hành đầy đủ MCP-Hub Gateway: Cài đặt Env Vars, Task Scheduler, trigger keywords, Troubleshooting, và cấu trúc file."
+      },
+      {
+        "name": "MCP-Hub Gateway Architecture Design v1.1",
+        "path": "00_System/Plans/MCP-Hub-Gateway/MCP_Hub_Architecture_Design.md",
+        "tags": [
+          "architecture",
+          "system-design",
+          "mcp-hub"
+        ],
+        "summary": "Tài liệu thiết kế hệ thống chi tiết cho MCP-Hub Gateway (v1.1) hoạt động dưới dạng Dumb Proxy. Hỗ trợ Parallel 15s handshake và tương lai SSE/WebSocket."
+      },
+      {
+        "name": "DSCR-88 BRD - Typing Indicator",
+        "path": "01_Inbox/AI_Output/DSCR-88-BRD.md",
+        "tags": [
+          "BA",
+          "BRD",
+          "omni-support",
+          "typing-indicator"
+        ],
+        "summary": "Tài liệu yêu cầu nghiệp vụ cho tính năng Typing Indicator (Real-time). Bao gồm AC chi tiết về độ trễ, throttle và timeout."
+      },
+      {
+        "name": "DSCR-97 BRD - Skill Transfer Event",
+        "path": "01_Inbox/AI_Output/DSCR-97-BRD.md",
+        "tags": [
+          "BA",
+          "BRD",
+          "omni-support",
+          "system-event"
+        ],
+        "summary": "Tài liệu yêu cầu nghiệp vụ cho tính năng gửi System Event khi chuyển tiếp Kỹ năng. Bao gồm AC về Payload, Persistence và History retrieval."
+      },
+      {
+        "name": "AFSP-2517 BRD - Livestream App Integration",
+        "path": "10_Work_FCI/OmniSupport/Documentation/FRT-CRs/AFSP-2517/2026-05-14-BRD-AFSP-2517.md",
+        "tags": [
+          "BA",
+          "BRD",
+          "omni-support",
+          "livestream-app"
+        ],
+        "summary": "Tài liệu yêu cầu nghiệp vụ cho tính năng nhận và xử lý bình luận Livestream từ App/Web. Bổ sung campaign mặc định và điều hướng phân loại platform."
+      },
+      {
+        "name": "Broadcast Campaigns Mockup v0.6",
+        "path": "10_Work_FCI/Omni_Support_v1/02_Requirements_Docs/Drafts/Broadcast_Campaign-Mockup/Mockup_Broadcast_Campaigns-v0.6.html",
+        "tags": [
+          "mockup",
+          "UI-UX",
+          "broadcast",
+          "omni-support",
+          "dark-mode",
+          "glassmorphism"
+        ],
+        "summary": "Bản Mockup v0.6 nâng cấp toàn diện: Premium dark mode Glassmorphism (Indigo/Emerald/Amber/Rose), Sidebar collapsible, 5 Stat Cards SVG sparklines, iPhone live preview realtime trong wizard, 4-step creation wizard (Info→Content→Audience→Schedule), Campaign Detail modal với tab Danh sách đối tượng + Technical Logs terminal style. Light/Dark toggle. Vanilla CSS, không dùng Tailwind."
+      },
+      {
+        "name": "Broadcast Campaigns Mockup v0.5",
+        "path": "10_Work_FCI/Omni_Support_v1/02_Requirements_Docs/Drafts/Broadcast_Campaign-Mockup/Mockup_Broadcast_Campaigns-v0.5.html",
+        "tags": [
+          "mockup",
+          "UI-UX",
+          "broadcast",
+          "omni-support"
+        ],
+        "summary": "Bản Mockup tương tác v0.5 đầy đủ các tính năng: Quản lý Template, Lọc đối tượng (Dynamic/Import), Technical Logs (Account tracking), và SenderID identification."
+      },
+      {
+        "name": "Broadcast Campaigns Mockup v0.7",
+        "path": "10_Work_FCI/Omni_Support_v1/02_Requirements_Docs/Drafts/Broadcast_Campaign-Mockup/Mockup_Broadcast_Campaigns-v0.7.html",
+        "tags": [
+          "mockup",
+          "UI-UX",
+          "broadcast",
+          "omni-support",
+          "rate-limit",
+          "channel-message"
+        ],
+        "summary": "Bản Mockup v0.7 cập nhật toàn diện: loại bỏ ZNS/Zalo Broadcast, chỉ giữ Zalo Message (OpenAPI). Thêm Dashboard stats bar, Step 5 Rate Limit Config, multi-channel audience selector (5 kênh động), Run Mode Manual→disable schedule, Rate Limit Log filter, Technical Logs search/filter. JS syntax verified."
+      },
+      {
+        "name": "mcp-example Implementation Plan v3.6",
+        "path": "00_System/Plans/mcp-example-implementation-plan.md",
+        "tags": [
+          "plan",
+          "architecture",
+          "mcp-example",
+          "router",
+          "security"
+        ],
+        "summary": "Kế hoạch triển khai Intelligent LLM Router v3.6 chi tiết qua 6 Phase với Safety Layer (Response Parser, context guard, backup rotation), switch mode thủ công, helper Routing Core get_client_and_model() và E2E Testing live."
+      },
+      {
+        "name": "DinxLLM User Guide",
+        "path": "00_System/Tools/DinxLLM_User_Guide.md",
+        "tags": [
+          "guide",
+          "documentation",
+          "mcp",
+          "dinxllm",
+          "tool_guide"
+        ],
+        "summary": "Hướng dẫn vận hành chi tiết mcp-example v4.1, bao gồm cấu trúc Dual-Tier router 2-luồng (Intranet ưu tiên / Public fallback), danh sách 6 tools và prompt mẫu, cơ chế Anti-Hallucination (SYSTEM_GUARD_PROMPT + temperature=0.1), cơ chế an toàn backup/rotation và troubleshooting."
+      },
+      {
+        "name": "Intent Map User Guide",
+        "path": "00_System/Tools/Intent_Map_User_Guide.md",
+        "tags": [
+          "guide",
+          "documentation",
+          "meta",
+          "routing",
+          "tool_guide"
+        ],
+        "summary": "Hướng dẫn vận hành chi tiết Intent Routing Map v2.0 cho Peter System. Giải thích kiến trúc định tuyến 2 bước (Always-on vs Intent Table), mô tả 10 intent chính, quy trình nạp luật cho AI và hướng dẫn bảo trì cho Sếp."
+      },
+      {
+        "name": "Omni Support Business Context",
+        "path": "10_Work_FCI/Omni_Support_v1/docs/2026-05-18-Omni-Support-Business-Context.md",
+        "tags": [
+          "fpt-ai",
+          "omni-support",
+          "business-context",
+          "documentation"
+        ],
+        "summary": "Bản Business Context chính thức cho dự án Omni Support v1, định nghĩa tầm nhìn, sản phẩm, quy chuẩn tuân thủ và các giới hạn vận hành chuẩn xác."
+      },
+      {
+        "name": "AFSP-2517 SRS v1.1",
+        "path": "10_Work_FCI/Omni_Support_v1/02_Requirements_Docs/FRT-CRs/AFSP-2517/2026-05-18-SRS-AFSP-2517.md",
+        "tags": [
+          "srs",
+          "feature-spec",
+          "[COMPANY]",
+          "omni-support",
+          "livestream-app"
+        ],
+        "summary": "Bản đặc tả SRS v1.1 cho tính năng bình luận livestream đa kênh (App/Web). Tích hợp campaign mặc định theo kênh website, ghim cố định từ dòng 2 trở xuống và tự động tạo/gán tag nguồn được bảo vệ."
+      },
+      {
+        "name": "AFSP-2517 SRS v1.3",
+        "path": "10_Work_FCI/Omni_Support_v1/02_Requirements_Docs/BRD/FRT-CRs/AFSP-2517/2026-05-22-SRS-AFSP-2517-v1.3.md",
+        "tags": [
+          "srs",
+          "feature-spec",
+          "[COMPANY]",
+          "omni-support",
+          "livestream-app",
+          "afsp-2517"
+        ],
+        "summary": "Bản đặc tả SRS v1.3 cập nhật: cơ chế tenantCode cho multiple website channels, platform optional, tag mapping mới (skip tag khi thiếu platform). Payload format chung với commenter object. Xuất file DOCX kèm theo."
+      },
+      {
+        "name": "Broadcast Campaigns Mockup v0.8",
+        "path": "10_Work_FCI/Omni_Support_v1/02_Requirements_Docs/Drafts/Broadcast_Campaign-Mockup/Mockup_Broadcast_Campaigns-v0.8.html",
+        "tags": [
+          "mockup",
+          "UI-UX",
+          "broadcast",
+          "omni-support",
+          "rate-limit",
+          "quota-pool"
+        ],
+        "summary": "Bản Mockup v0.8 với kiến trúc Central Quota Pool: quản lý rate limit ở cấp kênh (channel-level), không phải cấp campaign. Mỗi loại kênh (Zalo/FB/SMS) có 1 Token Bucket Pool chung. Tất cả campaign thuộc cùng kênh rút token từ pool này. Campaign hết token → chuyển sang trạng thái Pending, tự động resume khi pool có token."
+      },
+      {
+        "name": "AGENTS-AutoSync System Plan",
+        "path": "00_System/Plans/AGENTS-AutoSync/plan.md",
+        "tags": [
+          "plan",
+          "automation",
+          "agents-sync",
+          "system-upgrade"
+        ],
+        "summary": "[COMPLETED 2026-05-23] Tự động đồng bộ AGENTS.md thành công: (1) Thêm AUTO-SYNC markers, (2) Viết sync_agents.ps1 đọc mcp_config.json (với dynamic mcp-hub sub-servers parsing từ Active_MCP_Tools.md) + global_workflows/ + skills/, (3) Tích hợp vào /save-brain Step 0.5 silent và /recap Step 5 verbose, (4) Kiểm thử Idempotency PASS."
+      }
+    ],
+    "patterns": [
+      "Feasibility Study Non-Tech Rewrite: Cau truc tai lieu BA cho nguoi non-tech — dat tieng Viet len truoc, tu tieng Anh chuyen nganh trong ngoac don. Giai thich khai niem (OAuth = xac thuc, poll = do, rate limit = gioi han truy cap). Dung bang bieu don gian, tranh cau qua dai.",
+      "Graph Synthesizer v2: Fast Mode (tags/title) khi trigger qua save-brain. Deep Mode (full text + Scan Scope) khi user gọi trực tiếp /graph-sync. Mọi MOC lưu tại 30_Brain_Atlas/MOCs/.",
+      "Kiến trúc 3-Tier Rules (v2.1): Tầng 0 (Core) → Intent Map (Lookup) → Tầng 1 (Targeted Actions). Cấm quét toàn bộ file Tầng 1 để tìm Intent.",
+      "Targeted Section Read: Chỉ được phép đọc đúng section ## A-X trong file Tầng 1 sau khi đã tra cứu Intent Map.",
+      "Universal File Trigger: Tự động nạp File Ops Bundle (A-10 + A-11) khi có thao tác lưu/ghi/tạo file để đảm bảo format và folder logic.",
+      "Background Daemon (A-12): Kích hoạt theo yêu cầu (Peter-triggered) để đồng bộ trạng thái (task.md, session.json) mà không cần chạy nền liên tục.",
+      "Rule Router (Rule 5): Tự động phân loại Tầng 0 hay Tầng 1 khi thêm Rule mới; tự động kích hoạt /save-brain.",
+      "Live Pulse Protocol & Retrieval (A-7): Phân loại truy vấn Internal/External/Hybrid, TỰ ĐỘNG dùng NotebookLM fallback nếu Mastered Frameworks không có câu trả lời.",
+      "Vòng lặp /delegate (v5.0): Ticket → IPO Check → Retrieval → Plan (Decomposition) → Execute (Max 3 retries) → Critique → XML Log",
+      "Đóng gói kết quả bằng thẻ XML: <metadata>, <core_knowledge>, <actionable_items>, <decision_log>",
+      "Maintenance Archiving: Tự động lưu trữ báo cáo cũ vào 00_System/Archive/Logs/ hàng tuần.",
+      "Self-Critique (Rule 3): Hard-Stop chốt chặn cuối với Log Agent-verified.",
+      "MCP Pre-flight Check (Rule 4): Đối chiếu Active_MCP_Tools.md trước khi gọi bất kỳ tool nào.",
+      "Scrum PO Inside-Out: Ưu tiên xây dựng sức mạnh nội bộ (Team) để tạo ra giá trị bền vững bên ngoài (Khách hàng).",
+      "Quy tắc 70/30 (Grooming): PO cung cấp 70% mục tiêu/AC, Team đóng góp 30% giải pháp kỹ thuật.",
+      "3Cs Framework (Card, Confirmation, Conversation): Sử dụng hội thoại để làm rõ yêu cầu thay vì chỉ dựa vào tài liệu.",
+      "Dashboard Live-Wire: Sử dụng Dataview để tự động hóa hiển thị trạng thái Vault thay vì link cứng. Peter tự cập nhật 'Suy nghĩ' qua /save-brain Step 0.4.",
+      "Auto MCP Sync & Omni-CLI Extension Discovery (v3.2): Tự động phát hiện extension đa IDE qua CIM/WMI parent process walk. Sử dụng System.Diagnostics.Process với Timeout ngắt Async, TTL caching 60m, Index Reconciliation, cơ chế Safe Rollback phục hồi từ file .bak khi gặp lỗi file-lock Drop-box, và ghi UTF-8 no BOM.",
+      "Silent Bridge Architecture (v4.1): Sử dụng VBScript (wscript.exe) để chạy các tác vụ nền (Proxima, AutoWorker) hoàn toàn ẩn danh, loại bỏ hoàn toàn cửa sổ CMD gây xao nhãng.",
+      "On-Demand Watcher (A-9): Chuyển đổi mô hình AutoWorker từ chạy nền liên tục sang kích hoạt theo yêu cầu (Peter-triggered) để tiết kiệm tài nguyên.",
+      "Extension Bridge Architecture (v1.0): Mô hình Core Router + JSON Plugins. Tách biệt logic thực thi (Powershell) và cấu hình lệnh (JSON). Đảm bảo an toàn qua Whitelist Actions và Argument Sanitization.",
+      "Maintenance Archiving (v1.1): Tự động lưu trữ các Brief đã hoàn thành 100% tasks từ 00_System/Backlog sang 99_Archive/Backlog_Implemented để duy trì sự tập trung.",
+      "Group-Based Mockup Naming Convention: Mỗi nhóm tính năng (theo bảng Feature Priority trong Feasibility Study) tương ứng 1 file mockup HTML. Ví dụ: Nhóm 1 (F-QR-01→03) = Mockup_Group1_Connection_Manager.html, Nhóm 2 (F-GP-01→03) = Mockup_Group2_Group_Routing.html. Tránh dùng 'Phase' vì gây nhầm lẫn với lộ trình triển khai Sprint.",
+      "TikTok Connection Flow (Confirmed 2026-05-28): Admin tạo kênh -> hệ thống sinh QR -> 'Lưu & Tạo kết nối' -> kênh hiện trên Dashboard trạng thái 'Chờ xử lý' (vàng). Chủ shop quét QR + ủy quyền bên phía TikTok -> callback -> hệ thống tự động cập nhật thành 'Kết nối' (xanh). Không có step indicator vì bước 2 xảy ra bên ngoài Omni.",
+      "Multi-Platform Scraper Dispatcher (v1.4): Sử dụng dispatcher dựa trên location.hostname để định tuyến logic cào phù hợp (Skilljar/Udemy) trong cùng một service worker.",
+      "Ultimate Synergy v4.0: Peter (PM) -> CLAUDE.md (CDATA) -> Claude (Sandbox) -> XML Report -> Auto Worker (Backoff Read). Đảm bảo đồng bộ không tốn token LLM và chống Drop-box lock.",
+      "Dumb Proxy Architecture (MCP-Hub v5): Antigravity kết nối duy nhất vào Hub qua 2 meta-tools (hub_list_tools, hub_execute). Hub proxy xuống Sub-MCPs (Jira, GitHub...). Phá giới hạn 100-tool của Antigravity.",
+      "Lock-File Zombie Prevention (Windows): Dùng hub.lock chứa {pid, startedAt}. Script stop_hub.ps1 thực hiện Double Validation (ProcessName=node + StartTime delta<10s) trước khi kill để tránh nhầm process.",
+      "Push-Cache Architecture (v2.0): Để tránh deadlock Timeout khi Pull/Fetch tools, MCP-Hub tự động dump toàn bộ tool metadata vào JSON. Peter (qua sync_mcp.ps1) đọc file JSON này ngay lập tức với O(1) latency thay vì gọi mcp tool.",
+      "Conditional Session Sync (v1.0): Tích hợp đồng bộ MCP Tools vào workflow /recap (Step 5) với điều kiện kiểm tra Root Folder. Đảm bảo tính linh hoạt khi làm việc đa dự án mà không gây nhiễu cấu hình.",
+      "Enriched Cache Documentation (v1.0): Hub lưu trữ full Tool Schema (parameters/descriptions). Script sync_vocabulary.ps1 (English-only) tự động biên dịch cache thành tài liệu MD để AI đọc hiểu payload với độ chính xác tuyệt đối.",
+      "Zero-Hop Intelligent Router (mcp-example v4.2): Định tuyến thông minh EASY (deepseek-v4-flash) / HARD (deepseek-v4-pro) không qua Gateway trung gian. Tích hợp 2 shortcut tools ask_easy/ask_hard (thay thế cho ask_minimax/ask_deepseek cũ). Bảo vệ mã nguồn bằng Response Parser regex nới lỏng, Context Guard len//4, Timestamp Backup rotation tối đa 5 bản, và helper get_client_and_model() gom MODEL_ID + null-guard.",
+      "Anti-Hallucination Layer (mcp-example v4.1): Tích hợp SYSTEM_GUARD_PROMPT (buộc model chỉ dựa trên ground truth được cung cấp) + temperature=0.1 (giảm ngẫu nhiên) vào toàn bộ Public API calls (ask_llm_router Public, review_local_code, generate_code_to_file). Antigravity đóng vai Nhạc trưởng kiểm duyệt kết quả trước khi commit.",
+      "DinxLLM Routing Architecture (Confirmed 2026-05-27): EASY tasks → ask_llm_router hoặc ask_easy → [Intranet: deepseek-v4-flash via FPT Gateway | fallback: deepseek-v4-flash Public]. HARD tasks → ask_llm_router hoặc ask_hard → [Public only: deepseek-v4-pro, vì Gateway không có model HARD]. ONLYCODE → ask_onlycode → [Intranet only: minimax-m2.7 | offline → lỗi rõ ràng, không fallback]. Phân loại EASY/HARD dựa trên keyword (tóm tắt/dịch/liệt kê = EASY).",
+      "Minimax Thinking Block Compatibility (mcp-example server.py): Model minimax-m2.7 trả về content array gồm 2 items: {type:'thinking', thinking:'...'} + {type:'text', text:'...'}. Không thể dùng content[0]['text'] cứng. Phải dùng list comprehension: [item['text'] for item in res_json['content'] if item.get('type')=='text'] để lọc đúng text block.",
+      "Zalo Message Architecture (Confirmed 2026-05-21): Hệ thống Broadcast Campaigns của Omni Support KHÔNG dùng ZNS template hay Zalo OA Broadcast. Chỉ gửi tin nhắn thông thường qua Zalo OpenAPI (Tin Tư vấn + Tin Giao dịch). Daily API Request: 500 (OA ≤10k followers) hoặc 5%×followers (OA >10k). Rate limit: request/phút (lỗi -32 nếu vượt). Tin Tư vấn miễn phí 8 tin/48h, sau 55đ/tin. Tin Giao dịch 165đ/tin. Chỉ gửi được cho user có tương tác trong 7 ngày.",
+      "Facebook Messenger 24-Hour Rule (Confirmed 2026-05-21): Chỉ gửi marketing message trong 24h kể từ lần cuối user nhắn tin. Sau 24h chỉ gửi utility message. Broadcast opt-in tối đa 10 requests/user/7 ngày. Rate limit: 300 calls/giây/page.",
+      "Rate Limit Config Pattern (Omni Support v0.7): Wizard Step 5 cho phép cấu hình giới hạn gửi: daily cap, delay giữa các lần gửi, khung giờ gửi, error threshold auto-pause. Luôn tuân thủ giới hạn nền tảng + optional custom override.",
+      "Multi-Channel Audience Selection (Omni Support v0.7): Audience selector hỗ trợ chọn nhiều kênh cùng lúc, dynamic count thay đổi theo checkbox. Modal chi tiết có filter theo kênh + search + select all.",
+      "Central Quota Pool Architecture (Broadcast v0.8): Rate limit được quản lý ở cấp kênh (channel-level), không phải cấp campaign. Mỗi loại kênh (Zalo/FB/SMS) có 1 Token Bucket Pool chung. Tất cả campaign thuộc cùng kênh rút token từ pool này. Campaign hết token → chuyển sang trạng thái Pending, tự động resume khi pool có token.",
+      "Campaign Pending Lifecycle (Broadcast v0.8): Campaign Running hết Quota Pool token → auto Pending. User có thể manual Run để chạy ngay hoặc Pause để dừng hẳn. Campaign tự động resume khi pool được refresh. Trên UI có Schedule column hiển thị thời gian dự kiến chạy lại.",
+      "4 Audience Statuses Standard (Broadcast v0.8): Chuẩn hóa trạng thái gửi tin thành 4 trạng thái chung cho mọi kênh: In Progress (đang chờ gửi), Delivered (Omni đã gửi xong), Success (platform xác nhận thành công), Failed (gửi thất bại). Thời gian format hh:mm:ss dd/mm/yyyy.",
+      "Multi Time-Range Config (Broadcast v0.8): Rate limit wizard cho phép cấu hình nhiều khung giờ gửi (không chỉ 1 cặp). Mỗi khung giờ là 1 cặp from-to. Cho phép thêm/xóa linh hoạt, yêu cầu tối thiểu 1 khung giờ.",
+      "Custom Delay Input (Broadcast v0.8): Khoảng cách giữa các lần gửi có thể chọn từ dropdown (1/3/5/10 giây) hoặc nhập số tùy chỉnh qua input number. Chọn 'Tùy chỉnh' trong dropdown để kích hoạt input.",
+      "AGENTS.md Dual Role (Confirmed 2026-05-23): AGENTS.md phục vụ cả Antigravity (inject tự động qua RULE system mỗi session) lẫn OpenCode (auto-detect khi khởi động workspace). /recap KHÔNG đọc lại AGENTS.md — đây là ambient context luôn có sẵn. Các section thường xuyên thay đổi (MCP Servers, Skills) nên dùng AUTO-SYNC markers.",
+      "AGENTS-AutoSync Marker Pattern (v1.0): Dùng HTML comment markers trong AGENTS.md để phân vùng auto-sync: <!-- AUTO-SYNC:START:key --> ... <!-- AUTO-SYNC:END:key -->. Script chỉ ghi đè nội dung bên trong markers. Nội dung ngoài markers là MANUAL ZONE. Markers invisible khi render Markdown. Key format: kebab-case lowercase.",
+      "Broadcast SRS 3-Tier Quota Pool (Confirmed 2026-05-25): Mô hình Quota Pool 3 tầng — Platform-level (tổng hợp nền tảng) -> Channel-level (mỗi OA/Page/Channel có pool riêng) -> Campaign-level (campaign rút token từ channel pool). Campaign gửi song song, rút token độc lập. Campaign chỉ Pending khi tất cả channel pool đều hết token. FIFO trong scope từng channel pool.",
+      "Broadcast SRS Routing Logic (Confirmed 2026-05-25): Gán khách hàng cho channel theo lịch sử tương tác gần nhất (CRM-based). Fallback chỉ xảy ra khi khách hàng có lịch sử tương tác với channel khác VÀ channel đó còn token. Nếu không có fallback, chờ token đến khi channel gốc có token.",
+      "Broadcast SRS Exclusion List (Confirmed 2026-05-25): User uncheck khách hàng trong popup -> lưu vào Static Exclusion List [campaign_id, customer_id] Persistent DB ngay khi bấm 'Lưu lựa chọn'. Công thức: Audience = (Snapshot UNION Import) MINUS Exclusion List. Exclusion có độ ưu tiên cao nhất, loại khỏi cả 2 nguồn.",
+      "Broadcast SRS Filter Matrix AND (Confirmed 2026-05-25): Click badge channel + Search text + Status dropdown hoạt động AND đồng thời. Giữ nguyên search/status khi click badge (không reset). Persist state khi chuyển tab. Code Mockup tối giản — Dev phải implement theo SRS.",
+      "Broadcast SRS Snapshots & Auto-Retry (Confirmed 2026-05-25): Dynamic Filter quét 1 lần duy nhất tại Launch-time -> Snapshot cố định. total_audience = Snapshot + Import - Exclusion. Auto-Retry tối đa 3 lần, cách 5 giây, chỉ retry lỗi tạm thời. Audience channel lỗi vẫn ở In Progress (không chuyển Failed) chờ Retry.",
+      "Broadcast SRS Safe Edit & Grace Period (Confirmed 2026-05-25): Safe Edit Window ≤1 phút trước giờ phát -> disable Edit. Dual check: interval 30s + trigger click. Backend Grace Period 20 giây rộng hơn Frontend. Khi User Pause campaign -> không auto-resume (ưu tiên cao hơn System action).",
+      "TikTok Integration Connection Manager Pattern (Confirmed 2026-05-26): Voi ~250 TikTok shops, moi shop can OAuth rieng. Can OAuth Token Vault + Auto-Refresh Daemon (truoc expiry 2h) + Health Check 15s + Auto-Reconnect backoff (30s/2m/5m) + Alert escalation (>3 fail). Pattern tham khao Rotation Token Facebook hien tai cua Omni Support.",
+      "TikTok Business Account Bat Buoc (Confirmed 2026-05-26): TikTok Customer Service API, Business Messaging API, Comment API chi ho tro cho Business Account. Personal Account khong co cac API nay. Neu shop dung Personal Account -> bat buoc convert sang Business Account truoc khi ket noi. Ti le 100%.",
+      "TikTok Integration 3 Phuong An Personal Account (Confirmed 2026-05-26): Neu shop KHONG THE convert -> 3 phuong an thay the: (A) Marketing Partners (Buffer/Hootsuite/Sendible) - chi comment, khong chat/livestream; (B) Real-Device Infrastructure (TokPortal) - ca chat+comment+livestream nhung khong official; (C) Scraping - KHONG KHUYEN NGHI do TikTok active detect & ban.",
+      "TikTok Livestream Comment 3 Phuong An (Confirmed 2026-05-26): Phuong A (optimal) - TikTok Live API WebSocket realtime. Phuong B (fallback) - Polling 5-10s + Batch Push. Phuong C - Pancake Bridge (Pancake hien dang khong sync duoc livestream theo Survey R12). Khuyen nghi trien khai A ngay Phase 1.",
+      "TikTok Inbox va Comment Workflow (Confirmed 2026-05-26): Chat (Buyer Messages) tuong tu luong Zalo OA hien tai - Webhook TikTok Shop Customer Service API -> Omni Inbox -> Agent Assignment. Comment can phased rollout: fetch + hide/unhide + assign truoc, reply sau. Can confirm scope cu the voi TikTok Partner team.",
+      "TikTok 3-Tier Data Retention (Confirmed 2026-05-26): Voi 250 shop + chat + comment + livestream, volume data rat lon. De xuat 3 tier: Hot (7 ngay, SSD/Redis - performance), Warm (90 ngay, DB chinh - giong Omni policy), Cold (1 nam, Archive storage - audit/report)",
+      "TikTok Hybrid Permission Model (Confirmed 2026-05-26): 250 shop trong 1 Workspace -> chia Group theo cum (80 shop/group) + Pool Ecom trung tam (full access, take-over khi offline/quat tai). TVV chi thay shop trong group duoc phan quyen. UI can searchable multi-select + group preset.",
+      "TikTok QR Code Auth Pattern: Sử dụng mã QR động 15 phút sinh ra từ portal, chủ shop quét duyệt trực tiếp trên app di động, hệ thống tự động lưu Access/Refresh Token và silent refresh trước 2h.",
+      "TikTok Group Assignment Rules: Quyền được kế thừa tự động khi gán shop/TVV vào Group. TVV giới hạn tải tiếp nhận tối đa 100 ca. Nhóm Ecom trung tâm take-over khi cuộc hội thoại vi phạm SLA.",
+      "TikTok Feature Rollout Phases: Phân chia 11 tính năng nghiệp vụ thành 5 Phase (12 Sprint) song song với Broadcast Campaign để tránh xung đột nguồn lực.",
+      "Forward queue khi 0 TVV (OS-146): Assign/Forward by Skill cho phép chuyển tiếp ngay cả khi skill đích không có TVV online. Hội thoại → cập nhật Skill mới → Null Assignee → trạng thái Request → queue. Không hiển thị pop-up lỗi. Hệ thống ghi Session Log: `[Email] has moved the conversation to the queue [Skill]`.",
+      "BR_04 Bảo lưu SLA đã bỏ: Business Rule bảo lưu SLA khi Forward queue đã bị gỡ do conflict với các tính năng khác. Không có BR thay thế cho luồng này.",
+      "Persona Macro Default: áp dụng Persona in-memory ngay sau defaults.json và trước khi load plugins để Vault config và Plugins luôn giữ quyền tối thượng ghi đè lên các Macro Defaults."
+    ],
+    "gotchas": [
+      {
+        "issue": "NotebookLM MCP không hỗ trợ custom_prompt cho slide_deck",
+        "detail": "slide_deck chỉ có focus_prompt (chủ đề ngắn). custom_instructions luôn = null khi tạo qua MCP/CLI.",
+        "solution": "Dùng ocean_slide_scheduler.py (Playwright) hoặc tạo thủ công tại notebooklm.google.com",
+        "confirmed": "2026-05-05",
+        "action_rule": "A-3"
+      },
+      {
+        "issue": "Gọi Tool ẩn (ngầm) trước khi in log [Self-Critique] làm mất quyền kiểm soát của Sếp",
+        "detail": "AI có xu hướng chạy các MCP/Search tools ngay lập tức để tìm câu trả lời, dẫn đến việc bỏ qua Bước 4 của quy trình /Peter (in log trước khi thực thi). Đồng thời vi phạm nguyên tắc 'Targeted Read' khi tự ý nạp toàn bộ file .ai_action_rules.md.",
+        "solution": "Ép luồng thành 2 pha tách biệt: BẮT BUỘC trả về Text Response chứa '[Self-Critique]...' trước. Không gộp chung text và tool call trong cùng một turn nếu tool call đó là hành động chính.",
+        "confirmed": "2026-05-13",
+        "action_rule": "Rule 3 (Execution Ethics)"
+      },
+      {
+        "issue": "save_brain ghi đè toàn bộ brain.json khiến mất data của các luồng không liên quan",
+        "detail": "Khi AI dùng write_to_file (Overwrite) cho brain.json, chỉ giữ lại các section đã đọc trong context, các section khác bị xóa.",
+        "solution": "Dùng multi_replace_file_content để patch đúng các field thay đổi. Chỉ overwrite toàn bộ file nếu user yêu cầu hoặc schema cần tái cấu trúc lớn.",
+        "confirmed": "2026-05-13"
+      },
+      {
+        "issue": "OpenCode Client tự động serialize payload thành JSON String trong hub_execute",
+        "detail": "Khi gọi các sub-servers qua meta-tool hub_execute, client OpenCode hoặc model tự động serialize payload thành String. Các sub-server FastMCP kiểm tra kiểu nghiêm ngặt (như proxima) sẽ từ chối và báo lỗi 'expected record, received string'.",
+        "solution": "Đã vá lỗi (hotfix) trực tiếp tại Gateway MCP-Hub (dist/tools.js). Gateway tự động parse chuỗi JSON sang Object, đồng thời chuẩn hóa 'null'/'undefined'/chuỗi rỗng trước khi chuyển tiếp cho sub-servers.",
+        "confirmed": "2026-05-21"
+      },
+      {
+        "issue": "TikTok Personal Account hoàn toàn không hỗ trợ API chat/comment/livestream — gây rủi ro cho dự án 250 kênh",
+        "detail": "Survey ghi nhận các kênh TikTok do shop tự tạo, không rõ Business hay Personal. TikTok Customer Service API, Business Messaging API, Comment API chỉ hỗ trợ Business Account. Personal Account không có các API này. Display API chi ~100 req/ngay, khong du cho production.",
+        "solution": "Phase 0 bat buoc: FRT ra soat 250 shop, convert Personal sang Business. Neu khong convert duoc -> Real-Device Infrastructure (TokPortal) hoac loai khoi scope. Tuyet doi khong scraping (TikTok active detect & ban).",
+        "confirmed": "2026-05-26",
+        "action_rule": "A-2 ([COMPANY] Omni Support)"
+      },
+      {
+        "issue": "Proxima Internet Search khong tra ve URL cu the cho cac nguon thong tin",
+        "detail": "Khi goi Proxima internet_search, ket qua tra ve text nhung khong kem link URL nguon. Dan den phai fetch rieng tung trang de lay URL cu the.",
+        "solution": "Sau khi goi Proxima, can chu dong fetch trang chinh cua cac API docs (developers.tiktok.com, business-api.tiktok.com, partner.tiktokshop.com...) de lay link URL cu the. Ghi nhan link vao phan Nguon tham khao cua file output.",
+        "confirmed": "2026-05-26"
+      },
+      {
+        "issue": "OpenCode agent can goi skill truoc khi thuc hien workflow de dam bao instructions duoc inject",
+        "detail": "Khi chay /save-brain hoac /recap, OpenCode co the khong tu dong trigger skill awf-librarian hoac awf-the-project-recap. Skill instructions khong duoc inject auto trong runtime.",
+        "solution": "Can chu dong goi skill bang tool skill() truoc khi thuc hien workflow de dam bao instructions duoc nap vao context.",
+        "confirmed": "2026-05-26"
+      },
+      "Folder map additions edge case: plugin_cfg pop('folder_map_additions') trước khi deep merge để tránh đẩy nhầm vào root level của effective config.",
+      "Resolution timing: output của load_effective_config là pre-resolution (chưa giải quyết placeholder {{key}}), để dành việc nội suy cho các downstream consumers như sync_rules.py."
+    ],
+    "conventions": [
+      "Tên file: YYYY-MM-DD-Ten-File-Viet-Tat.md",
+      "Tags tiếng Anh, nội dung tiếng Việt",
+      "Heading: # Tiêu đề chính, ## Phần, ### Chi tiết",
+      "Local context files: .ai_context.md"
+    ]
+  },
+  "gotchas": [],
+  "recent_files": []
+}

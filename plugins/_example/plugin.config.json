@@ -1,0 +1,36 @@
+{
+  "_comment": "EXAMPLE PLUGIN — Copy this directory and rename to your plugin ID",
+
+  "name": "my-plugin",
+  "version": "1.0.0",
+  "display_name": "My Plugin (Example)",
+  "platform_version_required": ">=1.0.0",
+
+  "hooks": {
+    "rule_templates": [
+      "plugins/_example/rules/custom-rule.template.md"
+    ],
+    "agents": [],
+    "folder_map_additions": {
+      "my_folder": "{{work}}/MyFolder"
+    },
+    "brain_additions": {
+      "gotchas": [
+        "This is a plugin-specific gotcha that will appear in brain context."
+      ]
+    }
+  },
+
+  "requires_integrations": [],
+
+  "config_schema": {
+    "type": "object",
+    "properties": {
+      "my_setting": {
+        "type": "string",
+        "default": "",
+        "description": "Example setting for this plugin"
+      }
+    }
+  }
+}
