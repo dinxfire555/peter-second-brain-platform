@@ -28,7 +28,7 @@ Bảng tra cứu định tuyến thần tốc dành cho Hệ thống Nhận th�
 | `RESEARCH` | "tìm giúp", "tra cứu", "trong vault", "tìm trong notes" | **A-7** → Vault-first | `[MCP: NotebookLM] [Risk: SAFE]` |
 | `HYBRID` | "tổng hợp và search", "kết hợp", "đối chiếu", "nội bộ vs web" | **A-7** → Hybrid Synthesis | `[MCP: NotebookLM, Proxima] [Risk: SAFE]` |
 | `LEARNING` | "học", "dạy tôi", "tóm tắt khóa", "digest", "khóa học" | **A-4** → Learning_Coach | `[MCP: None] [Risk: SAFE]` |
-| `SUPPORT` | "Omni Support", "[COMPANY]", "SLA", "workspace", "agent" | **A-2** → FCI_Expert | `[MCP: NotebookLM] [Risk: SAFE]` |
+| `SUPPORT` | "Omni Support", "[COMPANY]", "SLA", "workspace", "agent" | **A-2** → Support_Agent | `[MCP: NotebookLM] [Risk: SAFE]` |
 | `TECH` | "code", "debug", "fix lỗi", "implement", "Angular" | **A-8** → PM Mode | `[MCP: Proxima] [Risk: SAFE] [Post-task: **A-17**]` |
 | `SYSTEM` | "cập nhật rule", "sửa vault", "audit", "script", "/delegate", "validation", "proof", "nghiệm thu", "kiểm toán" | **A-8** → PM Mode + IPO Check | `[MCP: None] [Risk: RED ZONE ⚠️] [Post-task: **A-17**]` |
 | `SYNC-MCP` | "/sync-mcp", "đồng bộ mcp", "sync tool", "update tool list" | **A-14** → MCP Sync Bridge | `[MCP: None] [Risk: SAFE]` |
