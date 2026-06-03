@@ -17,7 +17,8 @@ try:
         write_vault_config,
         generate_vault_structure,
         seed_file,
-        install_ai_workflows
+        install_ai_workflows,
+        install_optional_tools
     )
 except ImportError as e:
     logging.critical(f"❌ Lỗi nghiêm trọng: Không thể import thư viện khởi tạo: {e}")
@@ -125,6 +126,17 @@ def run_init(args_dict):
     except Exception as e:
         logging.error(f"⚠️ Không thể cài đặt AI Workflows: {e}")
         
+    # ── Step 7: Cài đặt công cụ tùy chọn (Plugins) ──
+    try:
+        install_optional_tools(
+            vault_root_path,
+            args_dict.get("setup_mcphub", False),
+            args_dict.get("install_proxima", False),
+            args_dict.get("install_notebooklm", False)
+        )
+    except Exception as e:
+        logging.error(f"⚠️ Lỗi cài đặt công cụ tùy chọn: {e}")
+
     logging.info("\n🎉 CHÚC MỪNG! Second Brain Platform đã được khởi tạo thành công! 🎉")
 
 
@@ -159,6 +171,21 @@ def main_cli():
         action="store_true",
         help="Cho phép ghi đè cấu hình vault.config.json hiện tại nếu có"
     )
+    parser.add_argument(
+        "--setup-mcphub",
+        action="store_true",
+        help="Cấu hình MCP-Hub (Local Gateway)"
+    )
+    parser.add_argument(
+        "--install-proxima",
+        action="store_true",
+        help="Tự động cài đặt Proxima (cần Git và Node.js)"
+    )
+    parser.add_argument(
+        "--install-notebooklm",
+        action="store_true",
+        help="Cài đặt cấu hình NotebookLM MCP"
+    )
     
     args = parser.parse_args()
     
@@ -167,7 +194,10 @@ def main_cli():
         "agent_name": args.agent_name,
         "language": args.lang,
         "vault_root": args.vault_root,
-        "force": args.force
+        "force": args.force,
+        "setup_mcphub": args.setup_mcphub,
+        "install_proxima": args.install_proxima,
+        "install_notebooklm": args.install_notebooklm,
     }
     
     run_init(args_dict)

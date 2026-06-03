@@ -17,11 +17,15 @@ ENGINE_DIRS = [
     "core",       # templates, schemas, defaults, migrations
     "scripts",    # sync_engine.py, audit_paths.py, validate.py...
     "plugins",    # plugin.config.json và rule templates
+    "tools",      # MCP-Hub, etc.
+    "ai_workflows", # workflows and skills
 ]
 
 # Engine files đơn lẻ nằm ngoài ENGINE_DIRS
 ENGINE_FILES = [
     "00_System/Meta/Intent_Map.md",
+    "init.py",
+    "setup.py",
 ]
 
 # ── Generated files (output của sync_engine.py — KHÔNG phải source) ────────────
@@ -31,7 +35,7 @@ GENERATED_FILES = {
     ".brain/brain.data.json",
 }
 
-INCLUDE_EXT = {".md", ".json", ".py"}
+INCLUDE_EXT = {".md", ".json", ".py", ".bat", ".ps1", ".vbs"}
 
 # ── Patterns ────────────────────────────────────────────────────────────────────
 PATTERNS = {
@@ -62,6 +66,8 @@ def audit_file(fpath: Path):
     except Exception:
         return
     for pname, pattern in PATTERNS.items():
+        if pname == "absolute_win_path" and fpath.suffix == ".md":
+            continue  # Bỏ qua check đường dẫn tuyệt đối trong tài liệu markdown
         if pname in TEMPLATE_ONLY_PATTERNS:
             if not any(rel_path.startswith(td) for td in TEMPLATE_DIRS):
                 continue

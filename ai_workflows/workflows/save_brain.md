@@ -119,7 +119,7 @@ PHẢI kèm mô tả:
 Áp dụng trên danh sách file từ 0.1:
 1. Đọc `tags:` (YAML) & keywords tên file -> Gom nhóm chủ đề.
 2. Tự động thêm `tags` nếu thiếu (chỉ thêm, KHÔNG sửa nội dung).
-3. Tạo/Update file MOC tại `30_Brain_Atlas/MOCs/` nếu nhóm file chưa được liên kết.
+3. Tạo/Update file MOC tại `30_Knowledge/MOCs/` nếu nhóm file chưa được liên kết.
 
 ### 0.3. Quick Report
 In ra log: `🌐 Graph-Sync (Fast): Xong! | MOC updated: X file | Auto-tagged: Y file`. Tiếp tục save-brain.

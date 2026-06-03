@@ -138,12 +138,28 @@ def main():
     selected_adapter = prompt_choice("Bạn đang sử dụng hệ thống AI nào?", adapter_options)
     print()
 
-    # 6. Bước 5 (Review & Confirm): In lại summary
+    # 6. Bước 5 (Plugins): Cài đặt công cụ mở rộng
+    print(f"{Colors.BOLD}--- BƯỚC 5: Công cụ mở rộng (Plugins) ---{Colors.RESET}")
+    print(f"{Colors.CYAN}Hệ thống hỗ trợ cài đặt tự động một số công cụ mạnh mẽ:{Colors.RESET}")
+    setup_mcphub = prompt_choice("Bạn có muốn cấu hình MCP-Hub (Local Gateway) không?", {"Y": "Có", "N": "Không"}) == "Y"
+    
+    install_proxima = False
+    install_notebooklm = False
+    
+    if setup_mcphub:
+        install_proxima = prompt_choice("Bạn có muốn cài đặt Proxima (Local AI Proxy kết nối GPT/Claude miễn phí) không?", {"Y": "Có", "N": "Không"}) == "Y"
+        install_notebooklm = prompt_choice("Bạn có muốn cài đặt NotebookLM MCP (Kết nối Google NotebookLM qua uvx) không?", {"Y": "Có", "N": "Không"}) == "Y"
+    else:
+        print(f"{Colors.YELLOW}👉 Bỏ qua cài đặt Proxima và NotebookLM vì yêu cầu MCP-Hub.{Colors.RESET}")
+    print()
+
+    # 7. Bước 6 (Review & Confirm): In lại summary
     print(f"{Colors.BOLD}--- XÁC NHẬN CẤU HÌNH ---{Colors.RESET}")
     print(f" • {Colors.CYAN}Persona:{Colors.RESET} {selected_persona}")
     print(f" • {Colors.CYAN}Language:{Colors.RESET} {selected_language}")
     print(f" • {Colors.CYAN}Agent Name:{Colors.RESET} {selected_agent_name}")
     print(f" • {Colors.CYAN}AI Adapter:{Colors.RESET} {selected_adapter}")
+    print(f" • {Colors.CYAN}Plugins:{Colors.RESET} MCP-Hub: {'Yes' if setup_mcphub else 'No'} | Proxima: {'Yes' if install_proxima else 'No'} | NotebookLM: {'Yes' if install_notebooklm else 'No'}")
     print()
     
     confirm = prompt_choice("Bạn có chắc chắn với cấu hình này không?", {"Y": "Tiến hành cài đặt (Proceed)", "N": "Hủy bỏ"})
@@ -158,6 +174,9 @@ def main():
         "language": selected_language,
         "agent_name": selected_agent_name,
         "ai_adapter": selected_adapter,
+        "setup_mcphub": setup_mcphub,
+        "install_proxima": install_proxima,
+        "install_notebooklm": install_notebooklm,
         "vault_root": ".",
         "force": True  # Force = True vì user đã xác nhận đè ở bước Guardrail
     }

@@ -41,7 +41,7 @@ Dù đang ở trong Context Safe Zones, nếu gặp các hành động sau, Pete
 
 ### Giai đoạn 1: Context & Retrieval (Retrieval Layer)
 1. Đọc nội dung Ticket để hiểu Outcome.
-2. Tìm kiếm trong `30_Brain_Atlas/Mastered_Frameworks/` xem có quy trình nào phù hợp không.
+2. Tìm kiếm trong `30_Knowledge/Mastered_Frameworks/` xem có quy trình nào phù hợp không.
 3. Nếu thiếu tri thức chuyên môn, tự động dùng MCP (`notebooklm-mcp`) để hỏi Librarian Agent.
 
 ### Giai đoạn 2: Lập Kế hoạch (Planning)
@@ -69,7 +69,7 @@ Trước khi coi là hoàn thành, Peter phải tự hỏi:
 - Nếu chưa đạt, tự sửa lại cho đúng.
 
 ### Giai đoạn 5: Bàn giao & Nhật ký (XML Standardization)
-1. **Ghi Log:** Tạo/cập nhật file nhật ký tại `10_Work_FCI/Omni_Support/Logs/Delegate_Log_YYYY-MM-DD.md`.
+1. **Ghi Log:** Tạo/cập nhật file nhật ký tại `10_Work/Omni_Support/Logs/Delegate_Log_YYYY-MM-DD.md`.
    - **Bắt buộc bọc nội dung bằng thẻ XML:**
      ```xml
      <metadata>

@@ -51,7 +51,7 @@ Trước tiên, xác định ai đang gọi workflow này:
 > **Mục tiêu:** Phát hiện sợi dây liên kết ẩn mà tags/tiêu đề không thể hiện.
 
 ### Bước D1: IPO Check
-- **[I] INPUT:** Hỏi sếp chỉ định thư mục mục tiêu (ví dụ: `30_Brain_Atlas/`, hoặc "quét toàn bộ theo phạm vi chuẩn").
+- **[I] INPUT:** Hỏi sếp chỉ định thư mục mục tiêu (ví dụ: `30_Knowledge/`, hoặc "quét toàn bộ theo phạm vi chuẩn").
 - **[P] PROCESS:** Xác định thứ tự quét theo folder.
 - **[O] OUTPUT:** Xác định danh sách file MOC sẽ tạo/cập nhật.
 
@@ -63,10 +63,10 @@ Quét **từng folder** theo thứ tự dưới đây. **KHÔNG quét toàn bộ
 |--------|---------|
 | `00_System/` | ✅ Quét toàn bộ, **bỏ qua** `00_System/Tools/` |
 | `01_Inbox/` | ✅ Quét toàn bộ |
-| `10_Work_FCI/` | ✅ Quét toàn bộ |
-| `20_Business_Hub/` | ✅ Quét toàn bộ, **bỏ qua** `20_Business_Hub/App_Development/` |
-| `30_Brain_Atlas/` | ✅ Quét toàn bộ |
-| `40_Creative_Lab/` | ✅ Quét toàn bộ |
+| `10_Work/` | ✅ Quét toàn bộ |
+| `20_Business/` | ✅ Quét toàn bộ, **bỏ qua** `20_Business/App_Development/` |
+| `30_Knowledge/` | ✅ Quét toàn bộ |
+| `40_Creative/` | ✅ Quét toàn bộ |
 | `99_Archive/` | ✅ Quét toàn bộ |
 | `99_Assets/` | ✅ Quét toàn bộ |
 | **Red Zones** (app folders, Proxima, v.v.) | ❌ **BỎ QUA** toàn bộ |
@@ -91,14 +91,14 @@ Quét **từng folder** theo thứ tự dưới đây. **KHÔNG quét toàn bộ
 ### Bước D7: Red Zone Gate (An toàn)
 - ❌ KHÔNG chỉnh sửa nội dung file gốc (trừ trường hợp auto-tag thiếu).
 - ❌ KHÔNG xóa bất kỳ file nào.
-- ✅ Chỉ tạo/cập nhật file trong `30_Brain_Atlas/MOCs/`.
+- ✅ Chỉ tạo/cập nhật file trong `30_Knowledge/MOCs/`.
 
 ---
 
 ## 📄 MOC Output Rule (Áp dụng cho cả Fast và Deep Mode)
 
 ### Vị trí lưu
-Tất cả file MOC đều lưu vào: `30_Brain_Atlas/MOCs/`
+Tất cả file MOC đều lưu vào: `30_Knowledge/MOCs/`
 
 ### Cấu trúc bắt buộc của mỗi file MOC
 ```markdown

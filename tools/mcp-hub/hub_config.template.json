@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "obsidian": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@huangyihe/obsidian-mcp"
+      ],
+      "env": {
+        "OBSIDIAN_VAULT_PATH": "{VAULT_ROOT}",
+        "OBSIDIAN_API_TOKEN": "{OBSIDIAN_API_TOKEN_HERE}"
+      }
+    }
+  }
+}

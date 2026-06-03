@@ -81,7 +81,7 @@ graph TD
 
 - **Template:** `core/rules/templates/.ai_action_rules.template.md` chứa các placeholder tĩnh như `{agent_name}` hoặc biến thư mục như `{{creative}}`.
 - **Render:** Ngay khi có thay đổi từ `vault.config.json` (do user nhập hoặc qua Wizard), hệ thống sẽ chạy `sync_rules.py` để "đúc" (render) các template này thành file thực.
-- **Runtime:** AI đọc file đã render (ví dụ `.ai_action_rules.md`), ở đó biến `{agent_name}` đã biến thành tên thực và `{{creative}}` đã thành `40_Creative_Lab`. AI không cần phải học thêm một chỉ thị "Hãy tìm config để biết tên thư mục" nào cả — giảm tải Cognitive Load cho Agent.
+- **Runtime:** AI đọc file đã render (ví dụ `.ai_action_rules.md`), ở đó biến `{agent_name}` đã biến thành tên thực và `{{creative}}` đã thành `40_Creative`. AI không cần phải học thêm một chỉ thị "Hãy tìm config để biết tên thư mục" nào cả — giảm tải Cognitive Load cho Agent.
 
 ### 3. Vòng đời Khởi tạo (`setup.py` & `vault.config.json`)
 
